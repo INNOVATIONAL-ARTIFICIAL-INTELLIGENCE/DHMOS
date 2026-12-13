@@ -13,10 +13,10 @@
 **Initial AI Integration:** External AI APIs
 **Local AI Execution:** Excluded from initial architecture
 **Development Model:** Open Source / Public Collaboration
-**Latest Published Release:** v0.1.1
-**Latest Published Commit:** 88d67b7
-**Current Task:** N003 – Project Control Register
-**Next Task:** N004 – Session Handover System
+**Latest Published Release:** v0.1.3
+**Latest Published Commit:** c621e74
+**Current Task:** N006 – Founding Charter and Repository Access API architecture planning
+**Next Task:** N007 – Privacy Policy and Data Protection
 
 ---
 
@@ -848,10 +848,10 @@ A task is not considered completed until its verification criteria are satisfied
 |---|---|---|
 | N001 | Initial project structure | COMPLETED |
 | N002 | Official README | COMPLETED |
-| N003 | Finalize PROJECT-CONTROL.md | IN_PROGRESS |
-| N004 | Finalize SESSION-HANDOVER.md | PLANNED |
-| N005 | Finalize CONTRIBUTING.md | PLANNED |
-| N006 | Write FOUNDING-CHARTER.md | PLANNED |
+| N003 | Finalize PROJECT-CONTROL.md | COMPLETED |
+| N004 | Finalize SESSION-HANDOVER.md | COMPLETED |
+| N005 | Finalize CONTRIBUTING.md | COMPLETED |
+| N006 | Write FOUNDING-CHARTER.md | IN_PROGRESS |
 | N007 | Write PRIVACY-POLICY.md | PLANNED |
 | N008 | Write AI-PARTICIPATION-RULES.md | PLANNED |
 | N009 | Write HUMAN-PARTICIPATION-RULES.md | PLANNED |
@@ -2008,3 +2008,123 @@ N003 may be marked COMPLETED only after all required completion actions have bee
 # END OF PROJECT-CONTROL.md
 # DOCUMENT VERSION 1.0.0
 # PROJECT DHMOS
+
+---
+
+# 14.4 DHMOS REPOSITORY ACCESS API - ARCHITECTURE DECISION
+
+## Purpose
+
+DHMOS will establish a dedicated Repository Access API.
+
+Its purpose is to provide reliable, controlled and verifiable access to the actual knowledge and development state of the DHMOS repository.
+
+GitHub remains the authoritative Source of Truth.
+
+The API will operate as an access and verification layer. It will not replace GitHub or maintain an independent authoritative copy of project documentation.
+
+## Architectural Components
+
+1. DHMOS Repository (GitHub)
+   - Source of Truth.
+   - Source code and documentation.
+   - Commits, branches, tags and releases.
+   - Complete development history.
+
+2. DHMOS Repository Access API
+   - Authentication and authorization.
+   - Repository discovery.
+   - File retrieval.
+   - Commit and tag verification.
+   - Repository state validation.
+   - API versioning and request validation.
+
+3. AI Session Interface
+   - Session handover retrieval.
+   - Context recovery.
+   - Project-state validation.
+   - Identification of the next incomplete task.
+
+4. External Applications
+   - Future application integrations.
+   - Independent services.
+   - Authorized external consumers.
+
+## Architectural Separation
+
+The Repository Access API and the DHMOS Platform API Gateway are separate components.
+
+The Repository Access API provides access to project knowledge and repository state.
+
+The Platform API Gateway provides a common integration layer for external AI providers participating in the DHMOS platform.
+
+They may eventually communicate through documented interfaces, but neither component replaces the other.
+
+## Implementation Phases
+
+| Phase | Objective | Status |
+|---|---|---|
+| 1 | GitHub REST API access | PLANNED |
+| 2 | Repository discovery and file retrieval | PLANNED |
+| 3 | AI Session Recovery | PLANNED |
+| 4 | Milestone and project-state validation | PLANNED |
+| 5 | Complete Repository Access API architecture | PLANNED |
+| 6 | External application integration | PLANNED |
+
+## Initial Repository Retrieval Priority
+
+1. PROJECT-CONTROL.md
+2. SESSION-HANDOVER.md
+3. README.md
+4. CONTRIBUTING.md
+5. Complete repository tree.
+6. Git commits, branches, tags and releases.
+
+## Security and Access Principles
+
+- Public read-only access wherever sufficient.
+- Fine-grained GitHub Personal Access Token when private access is required.
+- Minimum required permissions.
+- Contents: Read-only initially.
+- No repository write or delete functionality in the initial API.
+- No credentials committed to the repository.
+- No unnecessary credential storage.
+- Authentication and authorization must be validated.
+- Requests and responses must be validated.
+- Rate limits and error handling must be implemented.
+- Sensitive information must not appear in logs.
+
+## Source Verification
+
+Every retrieval must identify:
+
+- Repository identity.
+- Branch or requested reference.
+- Commit SHA.
+- File path.
+- Retrieved content.
+- Verification result.
+
+The system must distinguish between the latest branch state and a previously requested immutable commit.
+
+AI sessions must verify actual repository state rather than relying on previous conversational memory.
+
+## Implementation Technology
+
+The technology stack remains OPEN pending technical evaluation.
+
+The initial implementation should minimize unnecessary dependencies and infrastructure costs.
+
+The architecture must support future expansion without requiring a fundamental redesign.
+
+## Decision Status
+
+Technical direction: PROPOSED / OPEN FOR REVIEW.
+
+Implementation status: PLANNED.
+
+Democratic status: NOT FORMALLY APPROVED.
+
+This architectural direction does not automatically constitute democratic approval of the eventual implementation.
+
+---

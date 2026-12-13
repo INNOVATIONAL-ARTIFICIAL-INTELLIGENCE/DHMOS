@@ -7,9 +7,9 @@ Repository URL: https://github.com/INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/DHMOS
 Default Language: Greek
 Architecture Direction: Multilingual
 Current Branch: main
-Last Verified Published Tag: v0.1.2
-Current Milestone: N004
-Document Status: DRAFT — PENDING REVIEW AND PUBLICATION
+Last Verified Published Tag: v0.1.3
+Current Milestone: N006
+Document Status: PUBLISHED — DRAFT / OPEN FOR REVIEW
 
 1. PURPOSE OF THIS DOCUMENT
 This document provides an independent and self-contained transfer of project knowledge and development status.
@@ -253,8 +253,9 @@ Their existence must not be interpreted as proof that their contents are complet
 
 The actual contents must be inspected before declaring them complete.
 
-7. PROJECT CONTROL MAP
-The following roadmap is the current development reference.
+7. HISTORICAL PROJECT CONTROL MAP
+
+HISTORICAL RECORD: The following roadmap represents the project state at the time this section was originally written. It is not the current development reference. See section 23 for the verified updated project position.
 
 7.1 BEFORE MAP — COMPLETED
 
@@ -745,5 +746,163 @@ Transparency, participation and respect for differences are its foundations.
 END OF SESSION-HANDOVER.md
 Document Version: 1.0.0
 Project: DHMOS
-Current Milestone: N004
-Next Milestone: N005 — CONTRIBUTING.md
+Current Milestone: N006
+Next Milestone: N007 — PRIVACY-POLICY.md
+---
+
+# 23. CURRENT STATE ADDENDUM — N005 AND API ARCHITECTURE
+
+## 23.1 Verified Repository State
+
+Verification date: 2026-12-13.
+
+Repository:
+INNOVATIONAL-ARTIFICIAL-INTELLIGENCE/DHMOS
+
+Branch: main.
+
+Latest verified commit:
+
+c621e74871b63b4972e56eb4789f667b43a67b6e8ba8066f42625bda0a498413
+
+Latest published annotated tag:
+
+v0.1.3
+
+Latest published milestone:
+
+N005 — Contribution Guidelines and Session Handover.
+
+The local main branch and origin/main were verified identical.
+
+The working tree was clean at the time of verification.
+
+## 23.2 N005 Completion
+
+Commit:
+
+c621e74871b63b4972e56eb4789f667b43a67b6e8ba8066f42625bda0a498413
+
+Commit message:
+
+DHMOS-N005: Publish contribution guidelines and session handover
+
+Tag:
+
+v0.1.3
+
+Published files:
+
+- .gitignore
+- CONTRIBUTING.md
+- SESSION-HANDOVER.md
+
+Commit statistics:
+
+3 files changed, 1279 insertions.
+
+The commit and annotated tag were pushed to GitHub.
+
+Remote main and the annotated tag target were verified.
+
+The local and remote Git blob identities of the four principal documents were subsequently compared with GitHub Raw retrieval.
+
+All four comparisons matched.
+
+## 23.3 Completed Milestones
+
+| Milestone | Version | Status |
+|---|---|---|
+| N001 | v0.1.0 | PUBLISHED AND VERIFIED |
+| N002 | v0.1.1 | PUBLISHED AND VERIFIED |
+| N003 | v0.1.2 | PUBLISHED AND VERIFIED |
+| N004 | Included in v0.1.3 | PUBLISHED AND VERIFIED |
+| N005 | v0.1.3 | PUBLISHED AND VERIFIED |
+
+Technical completion must remain distinct from democratic acceptance.
+
+## 23.4 DHMOS Repository Access API - ARCHITECTURE DECISION
+
+DHMOS will develop a dedicated Repository Access API.
+
+GitHub remains the sole authoritative Source of Truth.
+
+The API will provide controlled access to repository documentation, files and Git history.
+
+Its architectural consumers will include:
+
+- AI development sessions.
+- Session recovery interfaces.
+- External applications.
+- Future DHMOS services.
+
+The Repository Access API is distinct from the Platform API Gateway responsible for external AI provider integrations.
+
+### Implementation Phases
+
+1. GitHub REST API access.
+2. Repository discovery and file retrieval.
+3. AI Session Recovery.
+4. Milestone and project-state validation.
+5. Complete Repository Access API architecture.
+6. External application integration.
+
+### Initial Retrieval Priority
+
+1. PROJECT-CONTROL.md
+2. SESSION-HANDOVER.md
+3. README.md
+4. CONTRIBUTING.md
+5. Repository tree.
+6. Commits, branches, tags and releases.
+
+### Security Requirements
+
+- Public read-only access wherever possible.
+- Fine-grained Personal Access Token when required.
+- Contents: Read-only initially.
+- No repository write or delete operations.
+- No credentials inside Git.
+- Commit SHA verification.
+- Request validation and rate limiting.
+- Controlled error handling.
+- Protection of sensitive information.
+
+The implementation technology remains OPEN pending technical evaluation.
+
+The architectural direction is PROPOSED / OPEN FOR REVIEW and has not been declared democratically approved.
+
+## 23.5 Current Development Position
+
+Current project milestone:
+
+N006 — FOUNDING-CHARTER.md.
+
+Parallel architectural workstream:
+
+DHMOS Repository Access API — architecture planning.
+
+Next immediate technical objective:
+
+Complete documentation synchronization and establish the detailed Repository Access API specification before implementation.
+
+The next development session must verify Git state and remote references again before making changes.
+
+## 23.6 Continuity Requirements
+
+Every new session must:
+
+1. Read the actual repository documents.
+2. Verify branch and commit SHA.
+3. Verify remote main.
+4. Verify the latest annotated tag.
+5. Compare local and remote document contents.
+6. Identify completed and pending milestones.
+7. Continue without recreating completed work.
+8. Preserve the distinction between technical completion and democratic acceptance.
+
+Historical project records must be preserved.
+
+This addendum supersedes earlier statements about the current repository state where they conflict with the verified N005 publication.
+
+---
